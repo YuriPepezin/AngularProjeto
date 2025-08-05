@@ -1,0 +1,147 @@
+/* Importa a fonte 'Poppins' do Google Fonts para se aproximar da fonte na imagem */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:host {
+  font-family: 'Poppins', sans-serif;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  background: radial-gradient(circle at 20% 90%, #d6244f, #23233c 40%, #034f41 90%);
+  box-sizing: border-box;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #FFFFFF;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.form-container {
+  width: 100%;
+  background-color: rgba(18, 42, 71, 0.5); /* Cor de fundo semi-transparente */
+  border: 1px solid #50E3C2;
+  border-radius: 25px;
+  padding: 30px;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px); /* Efeito de vidro fosco */
+  -webkit-backdrop-filter: blur(10px); /* Suporte para Safari */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.form-header {
+  text-align: center;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+}
+
+.form-header h2 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.form-header p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid #50E3C2;
+  border-radius: 10px;
+  padding: 0 15px;
+}
+
+.input-field svg {
+  margin-right: 10px;
+}
+
+.input-field input {
+  flex: 1;
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 12px 0;
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-field input::placeholder {
+  color: #a0a0a0;
+}
+
+/* Remove o preenchimento automático de fundo do navegador */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px #122a47 inset !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    caret-color: #FFFFFF; /* Adiciona cor ao cursor */
+}
+
+.submit-button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background-color: #FFFFFF;
+  color: #122A47;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}

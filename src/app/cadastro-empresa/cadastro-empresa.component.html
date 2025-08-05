@@ -1,0 +1,71 @@
+<div class="main-container">
+  <div class="content">
+    
+    <div class="header">
+      <img src="https://i.imgur.com/QE8yS5A.png" alt="Logo Margem Positiva" class="logo">
+      <h1>{{ title }}</h1>
+    </div>
+
+    <div class="form-container">
+      <div class="form-header">
+        <h2>{{ welcomeMessage }}</h2>
+        <p>{{ subtitle }}</p>
+      </div>
+      
+      <form>
+        <div class="input-group">
+          <label for="email">{{ emailLabel }}</label>
+          <div class="input-field">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="#50E3C2"/>
+            </svg>
+            <input type="email" id="email" value="rian@gmail.com">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="telefone">{{ phoneLabel }}</label>
+          <div class="input-field">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.68 14.91 16.08 14.82 16.43 14.93C17.55 15.3 18.76 15.51 20 15.51C20.55 15.51 21 15.96 21 16.51V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.09 8.31 8.82 8.59L6.62 10.79Z" fill="#50E3C2"/>
+            </svg>
+            <input type="tel" id="telefone" value="(75) 4002-8922">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="cnpj">{{ cnpjLabel }}</label>
+          <div class="input-field">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 7V3H2V21H22V7H12ZM6 19H4V17H6V19ZM6 15H4V13H6V15ZM6 11H4V9H6V11ZM6 7H4V5H6V7ZM10 19H8V17H10V19ZM10 15H8V13H10V15ZM10 11H8V9H10V11ZM10 7H8V5H10V7ZM20 19H12V17H14V15H12V13H14V11H12V9H20V19ZM18 11H16V13H18V11ZM18 15H16V17H18V15Z" fill="#50E3C2"/>
+            </svg>
+            <input type="text" id="cnpj" value="XX.XXX.XXX/0001-XX">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="senha">{{ passwordLabel }}</label>
+          <div class="input-field">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 8H17V6C17 3.24 14.76 1 12 1C9.24 1 7 3.24 7 6V8H6C4.9 8 4 8.9 4 10V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V10C20 8.9 19.1 8 18 8ZM12 17C10.9 17 10 16.1 10 15C10 13.9 10.9 13 12 13C13.1 13 14 13.9 14 15C14 16.1 13.1 17 12 17ZM15.1 8H8.9V6C8.9 4.29 10.29 2.9 12 2.9C13.71 2.9 15.1 4.29 15.1 6V8Z" fill="#50E3C2"/>
+            </svg>
+            <input type="password" id="senha" value="********">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="repita-senha">{{ confirmPasswordLabel }}</label>
+          <div class="input-field">
+             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 8H17V6C17 3.24 14.76 1 12 1C9.24 1 7 3.24 7 6V8H6C4.9 8 4 8.9 4 10V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V10C20 8.9 19.1 8 18 8ZM12 17C10.9 17 10 16.1 10 15C10 13.9 10.9 13 12 13C13.1 13 14 13.9 14 15C14 16.1 13.1 17 12 17ZM15.1 8H8.9V6C8.9 4.29 10.29 2.9 12 2.9C13.71 2.9 15.1 4.29 15.1 6V8Z" fill="#50E3C2"/>
+            </svg>
+            <input type="password" id="repita-senha" value="********">
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <button class="submit-button">{{ buttonText }}</button>
+
+  </div>
+</div>
